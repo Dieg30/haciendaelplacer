@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productos | Hacienda El Placer</title>
+    <meta name="description" content="Leche, queso casero, ganado y productos agrícolas de Hacienda El Placer en Quero, Tungurahua.">
+    <link rel="icon" href="IMG/logo/logo.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="CSS/variables.css">
+    <link rel="stylesheet" href="CSS/base.css">
+    <link rel="stylesheet" href="CSS/components.css">
+    <link rel="stylesheet" href="CSS/pages/productos.css">
+    <script src="JS/api/clima.js" defer></script>
+    <script src="JS/components.js" defer></script>
+    <script src="JS/main.js" defer></script>
+    <script src="JS/productos.js" defer></script>
+    </head>
+    <body>
+    <div id="header"></div>
+    <main>
+        <section class="banner banner--productos">
+        <div class="banner__contenido">
+            <h1 class="banner__titulo">Nuestros Productos</h1>
+            <p class="banner__texto">Del campo, lo mejor para ti</p>
+        </div>
+        </section>
+        <section class="catalogo seccion">
+        <div class="contenedor">
+            <div class="filtros">
+            <button class="filtro activo" data-categoria="todos"><i class="fa-solid fa-border-all"></i> Todos</button>
+            <button class="filtro" data-categoria="lacteos"><i class="fa-solid fa-cheese"></i> Lácteos</button>
+            <button class="filtro" data-categoria="ganado"><i class="fa-solid fa-cow"></i> Ganado</button>
+            <button class="filtro" data-categoria="agricolas"><i class="fa-solid fa-seedling"></i> Agrícolas</button>
+            </div>
+            <div class="catalogo__grid" id="listaProductos"></div>
+        </div>
+        </section>
+        <section class="contacto seccion" id="contacto">
+        <div class="contenedor contacto__grid">
+            <div class="contacto__info">
+            <h2>Visítanos</h2>
+            <p class="contacto__intro">Ven a la hacienda o escríbenos. Te atendemos con gusto.</p>
+            <ul class="contacto__lista">
+                <li><i class="fa-solid fa-location-dot"></i> El Placer, Quero, Tungurahua</li>
+                <li><i class="fa-solid fa-clock"></i> Lunes a domingo, 6:00 a 18:00</li>
+                <li><i class="fa-brands fa-whatsapp"></i> 098 765 4321</li>
+            </ul>
+            <a href="https://wa.me/593XXXXXXXXX?text=Hola,%20quisiera%20información%20sobre%20sus%20productos"
+                class="contacto__boton" target="_blank" rel="noopener">
+                <i class="fa-brands fa-whatsapp"></i> Escríbenos por WhatsApp
+            </a>
+            </div>
+            <div class="contacto__mapa">
+                <iframe
+                src="https://maps.google.com/maps?q=-1.4232516635847388,-78.583973086562&z=12&output=embed"
+                width="600"
+                height="450"
+                style="border:0;"
+                allowfullscreen
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Ubicación de Hacienda El Placer">
+                </iframe>
+            </div>
+        </div>
+        </section>
+    </main>
+    <div id="footer"></div>
+
+</body>
+</html>

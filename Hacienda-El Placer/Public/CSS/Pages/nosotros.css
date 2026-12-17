@@ -1,0 +1,124 @@
+    .banner--nosotros {
+    background-image:
+        linear-gradient(270deg, rgba(0, 0, 0, 0.45) 0%, rgba(0, 0, 0, 0) 70%),
+        url("../../IMG/nosotros/banner.png");
+    }
+    .historia__grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--espacio-lg);
+    align-items: center;
+    }
+    .historia__titulo {
+    position: relative;
+    padding-bottom: var(--espacio-sm);
+    margin-bottom: var(--espacio-md);
+    }
+    .historia__titulo::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 60px;
+    height: 3px;
+    background-color: var(--terracota);
+    }
+    .historia__texto p {
+    margin-bottom: var(--espacio-sm);
+    }
+    .historia__firma {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-top: var(--espacio-md);
+    font-family: var(--fuente-titulos);
+    font-size: var(--texto-lg);
+    color: var(--verde-oscuro);
+    }
+    .historia__firma i {
+    color: var(--terracota);
+    font-size: 1.6rem;
+    }
+    .historia__fotos {
+    position: relative;
+    padding-bottom: 60px;
+    }
+    .historia__foto {
+    border-radius: var(--radio-md);
+    object-fit: cover;
+    box-shadow: var(--sombra-fuerte);
+    }
+    .historia__foto--principal {
+    width: 85%;
+    height: 420px;
+    }
+    .historia__foto--secundaria {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 50%;
+    height: 200px;
+    border: 6px solid var(--crema-claro);
+    }
+    .mision-vision {
+    padding-top: 0;
+    margin-bottom: 40px;
+    }
+    .mision-vision .contenedor {
+    display: grid;
+    gap: var(--espacio-md);
+    }
+    .tarjeta-mv {
+    display: flex;
+    align-items: center;
+    gap: var(--espacio-md);
+    padding: var(--espacio-md) var(--espacio-lg);
+    border-radius: var(--radio-md);
+    }
+    .tarjeta-mv--mision {
+    background-color: #E6ECD8;
+    }
+    .tarjeta-mv--vision {
+    background-color: var(--verde-oscuro);
+    }
+    .tarjeta-mv--vision .tarjeta-mv__titulo {
+    color: var(--blanco);
+    }
+    .tarjeta-mv--vision p {
+    color: var(--crema);
+    }
+    .tarjeta-mv__icono {
+    width: 80px;
+    height: 80px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2.2rem;
+    background-color: var(--blanco);
+    color: var(--verde-oscuro);
+    }
+    .tarjeta-mv--vision .tarjeta-mv__icono {
+    background-color: rgba(255, 255, 255, 0.12);
+    color: var(--crema);
+    }
+    .tarjeta-mv__titulo {
+    margin-bottom: var(--espacio-xs);
+    }
+    @media (max-width: 900px) {
+    .historia__grid {
+        grid-template-columns: 1fr;
+    }
+    .historia__foto--principal {
+        width: 100%;
+        height: 320px;
+    }
+    }
+    @media (max-width: 600px) {
+    .tarjeta-mv {
+        flex-direction: column;
+        text-align: center;
+        padding: var(--espacio-md);
+    }
+    }

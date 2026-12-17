@@ -1,0 +1,23 @@
+[
+    {
+        "nombre": "María Guamán",
+        "lugar": "Quero",
+        "comentario": "El queso casero es buenísimo, fresquito y con ese sabor de antes. Siempre compro los domingos.",
+        "estrellas": 5,
+        "foto": "IMG/Opiniones/cliente1.webp"
+    },
+    {
+        "nombre": "Luis Pilamunga",
+        "lugar": "Cevallos",
+        "comentario": "Compré dos terneros y llegaron sanos y bien cuidados. Muy buena atención y precio justo.",
+        "estrellas": 5,
+        "foto": "IMG/Opiniones/cliente2.jpg"
+    },
+    {
+        "nombre": "Rosa Chicaiza",
+        "lugar": "Ambato",
+        "comentario": "La leche es pura y las papas salen excelentes. Se nota que trabajan con cariño.",
+        "estrellas": 4,
+        "foto": "IMG/Opiniones/cliente3.webp"
+    }
+]

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hacienda El Placer | Agricultura y Ganadería en Quero</title>
+    <meta name="description" content="Leche, queso casero, ganado y productos agrícolas frescos de Quero, Tungurahua.">
+    <link rel="icon" href="IMG/Logo/logo.webp">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="CSS/variables.css">
+    <link rel="stylesheet" href="CSS/base.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/pages/inicio.css">
+    <script src="JS/api/clima.js" defer></script>
+    <script src="JS/components.js" defer></script>
+    <script src="JS/main.js" defer></script>
+    <script src="JS/promociones.js" defer></script>
+    <script src="JS/opiniones.js" defer></script>
+    </head>
+    <body>
+    <div id="header"></div>
+    <main>
+        <section class="hero" id="inicio">
+        <div class="hero__contenido contenedor">
+            <h1 class="hero__titulo">Agricultura y Ganadería con Pasión</h1>
+            <p class="hero__texto">Trabajamos la tierra, cuidamos el ganado y producimos alimentos de calidad en el corazón de Quero.</p>
+            <a href="nosotros.html" class="boton">Conoce más <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        </section>
+        <section class="compromiso"></section>
+        <div class="contenedor">
+        <h2 class="seccion__titulo titulo-lineas">Nuestro Compromiso</h2>
+        <div class="compromiso__grid">
+        <div class="compromiso__item">
+            <div class="compromiso__icono"><i class="fa-solid fa-seedling"></i></div>
+            <h3>Producción Responsable</h3>
+            <p>Cultivamos con respeto por la tierra y sus ciclos.</p>
+        </div>
+        <div class="compromiso__item">
+            <div class="compromiso__icono"><i class="fa-solid fa-cow"></i></div>
+            <h3>Bienestar Animal</h3>
+            <p>Nuestro ganado crece sano, libre y bien cuidado.</p>
+        </div>
+        <div class="compromiso__item">
+            <div class="compromiso__icono"><i class="fa-solid fa-award"></i></div>
+            <h3>Productos de Calidad</h3>
+            <p>Leche, queso y cosechas frescas, directo del campo.</p>
+        </div>
+        </div>
+        <div class="campo-mesa">
+        <i class="fa-solid fa-hand-holding-heart campo-mesa__icono"></i>
+        <div>
+            <h2 class="campo-mesa__titulo">Del campo a tu mesa</h2>
+            <p class="campo-mesa__texto">Alimentos frescos y naturales</p>
+            <a href="productos.html" class="boton boton--borde">Descubrir productos <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        </div>
+    </div>
+        <section class="promociones">
+            <div class="contenedor">
+                <h2 class="seccion__titulo titulo-lineas">Promociones</h2>
+                <p class="seccion__subtitulo">Aprovecha nuestras ofertas de la semana, directo de la hacienda.</p>
+                <div class="promociones__grid" id="listaPromociones"></div>
+            </div>
+        </section>
+        <section class="opiniones">
+            <div class="contenedor">
+                <h2 class="seccion__titulo titulo-lineas">Lo que dicen nuestros clientes</h2>
+                <p class="seccion__subtitulo">La confianza de nuestra gente es nuestro mejor producto.</p>
+                <div class="opiniones__grid" id="listaOpiniones"></div>
+            </div>
+        </section>
+    </main>
+    <div id="footer"></div>
+</body>
+</html>

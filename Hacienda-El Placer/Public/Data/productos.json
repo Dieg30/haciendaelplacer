@@ -1,0 +1,13 @@
+[
+    { "nombre": "Leche fresca", "categoria": "lacteos", "descripcion": "Leche pura recién ordeñada, entera y natural.", "precio": 0.70, "unidad": "litro", "imagen": "IMG/Productos/leche.webp" },
+    { "nombre": "Queso casero grande", "categoria": "lacteos", "descripcion": "El más rendidor, perfecto para negocios o reuniones.", "precio": 10.00, "unidad": "unidad", "imagen": "IMG/Productos/queso.webp" },
+    { "nombre": "Terneros", "categoria": "ganado", "descripcion": "Terneros sanos, bien alimentados y desparasitados.", "precio": null, "unidad": "", "imagen": "IMG/Productos/ternero.webp" },
+    { "nombre": "Vaconas", "categoria": "ganado", "descripcion": "Vaconas jóvenes, listas para producción lechera.", "precio": null, "unidad": "", "imagen": "IMG/Productos/vacona.webp" },
+    { "nombre": "Toros para carne", "categoria": "ganado", "descripcion": "Animal completo en pie, criado en pastos naturales.", "precio": null, "unidad": "", "imagen": "IMG/Productos/toro.webp" },
+    { "nombre": "Papa Chola", "categoria": "agricolas", "descripcion": "Papa de la zona, recién cosechada.", "precio": 18.00, "unidad": "quintal", "imagen": "IMG/Productos/papachola.webp" },
+    { "nombre": "Papa Pan", "categoria": "agricolas", "descripcion": "Papa de buen tamaño, ideal para todo tipo de comida.", "precio": 16.00, "unidad": "quintal", "imagen": "IMG/Productos/papapan.webp" },
+    { "nombre": "Habas", "categoria": "agricolas", "descripcion": "Habas tiernas cosechadas en nuestros terrenos.", "precio": 15.00, "unidad": "quintal", "imagen": "IMG/Productos/habas.webp" },
+    { "nombre": "Arveja", "categoria": "agricolas", "descripcion": "Arveja fresca y de grano lleno.", "precio": 35.00, "unidad": "quintal", "imagen": "IMG/Productos/arveja.webp" },
+    { "nombre": "Zanahoria", "categoria": "agricolas", "descripcion": "Zanahoria dulce y crujiente, directo de la tierra.", "precio": 9.00, "unidad": "quintal", "imagen": "IMG/Productos/zanahoria.webp" },
+    { "nombre": "Maíz", "categoria": "agricolas", "descripcion": "Choclo y maíz de la sierra, cosecha de temporada.", "precio": 12.00, "unidad": "quintal", "imagen": "IMG/Productos/maiz.webp" }
+]

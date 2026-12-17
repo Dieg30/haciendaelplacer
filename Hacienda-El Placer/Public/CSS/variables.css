@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Nunito:wght@400;600;700&display=swap');
+
+:root {
+    --verde-oscuro: #3F5A3A;
+    --verde-medio: #6E8B4E;
+    --verde-claro: #A9B97A;
+    --crema: #F3EAD7;
+    --crema-claro: #FAF6EE;
+    --cafe-tierra: #5A3B26;
+    --cafe-claro: #8C6239;
+    --terracota: #D9895C;
+    --amarillo-maiz: #E3B55A;
+    --texto: #2E2A24;
+    --texto-suave: #6B645A;
+    --blanco: #FFFFFF;
+    --whatsapp: #25D366;
+    --fuente-titulos: 'Playfair Display', Georgia, serif;
+    --fuente-texto: 'Nunito', Arial, sans-serif;
+    --texto-sm: 0.875rem;
+    --texto-base: 1rem;
+    --texto-lg: 1.25rem;
+    --titulo-sm: 1.75rem;
+    --titulo-md: 2.25rem;
+    --titulo-lg: 3rem;
+    --espacio-xs: 0.5rem;
+    --espacio-sm: 1rem;
+    --espacio-md: 2rem;
+    --espacio-lg: 4rem;
+    --espacio-xl: 6rem;
+    --radio-sm: 8px;
+    --radio-md: 16px;
+    --radio-redondo: 50px;
+    --sombra-suave: 0 4px 12px rgba(63, 90, 58, 0.10);
+    --sombra-fuerte: 0 8px 24px rgba(63, 90, 58, 0.18);
+    --ancho-maximo: 1200px;
+    --transicion: all 0.3s ease;
+}

@@ -1,0 +1,180 @@
+    .banner--productos {
+    justify-content: center;
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)),
+        url("../../IMG/Productos/banner.webp");
+    }
+    .banner--productos .banner__contenido {
+    text-align: center;
+    }
+    .filtros {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.75rem;
+    margin-bottom: var(--espacio-lg);
+    }
+    .filtro {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.7rem 1.5rem;
+    border-radius: var(--radio-redondo);
+    border: 2px solid var(--verde-oscuro);
+    color: var(--verde-oscuro);
+    font-weight: 700;
+    font-size: var(--texto-base);
+    transition: var(--transicion);
+    }
+    .filtro:hover {
+    background-color: var(--crema);
+    }
+    .filtro.activo {
+    background-color: var(--verde-oscuro);
+    color: var(--blanco);
+    }
+    .catalogo__grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: var(--espacio-md);
+    }
+    .producto {
+    background-color: var(--blanco);
+    border-radius: var(--radio-md);
+    overflow: hidden;
+    box-shadow: var(--sombra-suave);
+    display: flex;
+    flex-direction: column;
+    transition: var(--transicion);
+    }
+    .producto:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--sombra-fuerte);
+    }
+    .producto__imagen {
+    position: relative;
+    height: 190px;
+    background-color: var(--crema);
+    }
+    .producto__imagen img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    }
+    .producto__categoria {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background-color: rgba(63, 90, 58, 0.9);
+    color: var(--blanco);
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 0.25rem 0.8rem;
+    border-radius: var(--radio-redondo);
+    }
+    .producto__cuerpo {
+    padding: var(--espacio-sm);
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    }
+    .producto__nombre {
+    margin-bottom: 0.4rem;
+    }
+    .producto__descripcion {
+    font-size: var(--texto-sm);
+    flex-grow: 1;
+    margin-bottom: var(--espacio-sm);
+    }
+    .producto__pie {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-top: 1px solid var(--crema);
+    padding-top: 0.75rem;
+    }
+    .producto__precio {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--terracota);
+    }
+    .producto__unidad {
+    font-size: var(--texto-sm);
+    color: var(--texto-suave);
+    margin-left: 0.25rem;
+    }
+    .producto__consultar {
+    font-weight: 700;
+    color: var(--verde-medio);
+    }
+    .producto__boton {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background-color: var(--whatsapp);
+    color: var(--blanco);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.3rem;
+    }
+    .producto__boton:hover {
+    transform: scale(1.1);
+    }
+    .contacto {
+    background-color: var(--crema-claro);
+    margin-bottom: 40px;
+    }
+    .contacto__grid {
+    display: grid;
+    grid-template-columns: 1fr 1.3fr;
+    gap: var(--espacio-lg);
+    align-items: center;
+    }
+    .contacto__intro {
+    margin: var(--espacio-xs) 0 var(--espacio-md);
+    }
+    .contacto__lista li {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: var(--espacio-sm);
+    font-weight: 600;
+    }
+    .contacto__lista i {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: var(--verde-oscuro);
+    color: var(--crema);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    }
+    .contacto__boton {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    margin-top: var(--espacio-sm);
+    background-color: var(--whatsapp);
+    color: var(--blanco);
+    padding: 0.9rem 1.8rem;
+    border-radius: var(--radio-redondo);
+    font-weight: 700;
+    }
+    .contacto__boton:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--sombra-fuerte);
+    }
+    .contacto__mapa iframe {
+    width: 100%;
+    height: 380px;
+    border: 0;
+    border-radius: var(--radio-md);
+    box-shadow: var(--sombra-fuerte);
+    }
+    @media (max-width: 900px) {
+    .contacto__grid {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,26 @@
+[
+    {
+        "titulo": "Combo Desayuno",
+        "descripcion": "Queso casero grande + 2 litros de leche fresca.",
+        "precioAntes": 11.40,
+        "precioAhora": 10.50,
+        "etiqueta": "Combo",
+        "imagen": "IMG/Productos/queso.webp"
+    },
+    {
+        "titulo": "Leche por galón",
+        "descripcion": "Lleva 5 litros de leche recién ordeñada.",
+        "precioAntes": 3.50,
+        "precioAhora": 3.00,
+        "etiqueta": "Ahorra",
+        "imagen": "IMG/Productos/leche.webp"
+    },
+    {
+        "titulo": "Papa Pan x2",
+        "descripcion": "Dos quintales de papa pusa recién cosechada.",
+        "precioAntes": 40.00,
+        "precioAhora": 35.00,
+        "etiqueta": "Cosecha",
+        "imagen": "IMG/Productos/papapan.webp"
+    }
+]
