@@ -10,10 +10,8 @@ async function cargarComponente(id, ruta) {
     }
     }
     document.addEventListener("DOMContentLoaded", async () => {
-    await cargarComponente("header", "components/header.html");
-    await cargarComponente("footer", "components/footer.html");
-    await cargarComponente("header", "components/header.html");
-    await cargarComponente("footer", "components/footer.html");
+    await cargarComponente("header", "Components/header.html");
+    await cargarComponente("footer", "Components/footer.html");
     if (typeof cargarClima === "function") cargarClima();
     const paginaActual = location.pathname.split("/").pop() || "index.html";
     document.querySelectorAll(".header__link").forEach(link => {
