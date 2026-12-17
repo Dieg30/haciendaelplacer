@@ -1,7 +1,7 @@
     .banner--nosotros {
     background-image:
         linear-gradient(270deg, rgba(0, 0, 0, 0.45) 0%, rgba(0, 0, 0, 0) 70%),
-        url("../../IMG/nosotros/banner.png");
+        url("../../IMG/Nosotros/banner.png");
     }
     .historia__grid {
     display: grid;
